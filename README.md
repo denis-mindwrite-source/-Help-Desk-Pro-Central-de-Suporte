@@ -27,7 +27,7 @@ Script `.bat` para analistas de suporte N1/N2 que centraliza as tarefas mais com
 
 ## 🚀 Como usar
 
-1. Faça o download do arquivo `sergey1.bat`
+1. Faça o download do arquivo `Help Desk Pro.bat`
 2. Clique com o botão direito → **Executar como Administrador**
 3. Navegue pelo menu numérico e siga as instruções na tela
 
@@ -61,7 +61,7 @@ A listagem de processos conta com **paginação automática**:
 ## 📁 Estrutura do Script
 
 ```
-sergey1.bat
+Help Desk Pro.bat
 ├── Verificação de Admin
 ├── MENU PRINCIPAL
 │   ├── [1] Impressoras
